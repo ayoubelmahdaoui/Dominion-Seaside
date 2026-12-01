@@ -20,7 +20,3 @@ Contient la partie Interface Homme-Machine (IHM) :
 
 Les deux modules sont regroupés dans ce dépôt afin de centraliser le code source du projet Dominion Seaside.
 
-## Dépôts d'origine
-
-- Partie Java : GitLab `dev-objets/etu/abouzida-elmahdaouia/dominion-seaside`
-- Partie IHM : GitLab `ihm/etu/abouzida-elmahdaouia/dominion-ihm`

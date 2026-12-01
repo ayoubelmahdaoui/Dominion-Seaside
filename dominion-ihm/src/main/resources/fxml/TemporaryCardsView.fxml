@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.HBox?>
+
+<fx:root type="HBox" xmlns="http://javafx.com/javafx/" xmlns:fx="http://javafx.com/fxml">
+
+    <children>
+        <HBox fx:id="temporaryCardsPane"/>
+    </children>
+
+</fx:root>

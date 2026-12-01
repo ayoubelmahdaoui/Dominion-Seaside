@@ -1,0 +1,106 @@
+.label {
+    -fx-text-fill: #2c1810;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+.button {
+    -fx-font-size: 18px;
+}
+#gameView {
+    -fx-background-image: url("/images/bg.jpg");
+    -fx-background-size: cover;
+}
+
+#playArea {
+    -fx-background-image: url("/images/parchment.jpg");
+    -fx-background-size: stretch;
+    -fx-pref-width: 1000;
+    -fx-opacity: 0.8;
+}
+
+#instruction {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+#choosePlayersRoot {
+    -fx-background-image: url("/images/bg.jpg");
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+}
+
+.button {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-padding: 10 25 10 25;
+}
+
+.button {
+    -fx-background-color: linear-gradient(#d4af37, #a67c00);
+    -fx-text-fill: white;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 12;
+    -fx-padding: 10 25 10 25;
+}
+
+.button:hover {
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.text-field {
+    -fx-background-radius: 8;
+    -fx-font-size: 16px;
+}
+
+.other-player-box {
+    -fx-background-color: rgba(0,0,0,0.45);
+    -fx-background-radius: 12;
+    -fx-padding: 25 0 0 0;
+    -fx-max-width: 220;
+    -fx-min-width: 220;
+    -fx-alignment: center;
+}
+
+.other-player-box .label {
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+.stat-badge {
+    -fx-background-color: rgba(40,40,40,0.85);
+    -fx-text-fill: #f2d36b;
+    -fx-font-weight: bold;
+    -fx-font-size: 15px;
+    -fx-background-radius: 8;
+    -fx-padding: 8 15 8 15;
+}
+.hand-container {
+    -fx-background-color: rgba(0, 0, 0, 0.12);
+    -fx-background-radius: 15;
+    -fx-padding: 20;
+}
+.inplay-container {
+    -fx-background-color: rgba(0, 0, 0, 0.10);
+    -fx-background-radius: 15;
+    -fx-padding: 20;
+}
+
+.pile-count {
+    -fx-background-color: black;
+    -fx-text-fill: white;
+    -fx-background-radius: 20;
+    -fx-min-width: 25;
+    -fx-min-height: 25;
+    -fx-max-width: 25;
+    -fx-max-height: 25;
+    -fx-alignment: center;
+    -fx-font-weight: bold;
+}
+
+#playerName {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}

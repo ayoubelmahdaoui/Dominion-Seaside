@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
+<?import fr.umontpellier.iut.dominionfx.views.CurrentPlayerView?>
+<?import fr.umontpellier.iut.dominionfx.views.OtherPlayersView?>
+<?import fr.umontpellier.iut.dominionfx.views.SupplyView?>
+<?import fr.umontpellier.iut.dominionfx.views.TemporaryCardsView?>
+<?import fr.umontpellier.iut.dominionfx.views.ScoresView?>
+<?import javafx.scene.layout.HBox?>
+<fx:root fx:id="gameView" type="javafx.scene.layout.HBox" spacing="20" alignment="TOP_CENTER" id="gameView" xmlns="http://javafx.com/javafx/" xmlns:fx="http://javafx.com/fxml/">
+    <children>
+        <VBox fx:id="playArea" spacing="20">
+            <HBox alignment="CENTER">
+                <Label fx:id="instruction"/>
+            </HBox>
+            <CurrentPlayerView fx:id="currentPlayerPane" />
+            <TemporaryCardsView fx:id="temporaryCardsPane"/>
+            <ScoresView fx:id="scoresPane" visible="false"/>
+            <HBox alignment="CENTER">
+            <Button fx:id="skip" text="Passer" translateY="-80"/>
+            </HBox>
+            <OtherPlayersView fx:id="otherPlayersPane" translateY="-80" VBox.vgrow="ALWAYS"/>
+        </VBox>
+        <SupplyView fx:id="supplyPane"/>
+    </children>
+</fx:root>
